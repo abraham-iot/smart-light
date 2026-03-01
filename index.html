@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Light ESP32</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#0f172a;color:white}
+header{background:linear-gradient(135deg,#2563eb,#06b6d4);padding:80px 20px;text-align:center}
+header h1{font-size:44px;margin:0}
+header p{font-size:18px;opacity:.9}
+.section{padding:60px 20px;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:#1e293b;padding:25px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card h3{margin-top:0;color:#38bdf8}
+.flow{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:30px}
+.flow span{background:#1e293b;padding:12px 18px;border-radius:8px}
+footer{text-align:center;padding:30px;background:#020617;opacity:.7}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Smart Light Control</h1>
+<p>Sistema IoT de iluminación con ESP32, Telegram y Siri</p>
+</header>
+
+<section class="section">
+<h2>Descripción</h2>
+<p>
+Smart Light ESP32 es un sistema de control de iluminación inteligente que permite
+encender y apagar luminarias mediante comandos de voz (Siri) y mensajería remota
+(Telegram), integrando conectividad IoT local y global.
+</p>
+
+<div class="flow">
+<span>Siri</span>
+<span>Telegram</span>
+<span>Internet</span>
+<span>ESP32</span>
+<span>Relay</span>
+<span>Luz</span>
+</div>
+</section>
+
+<section class="section">
+<h2>Características</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Control por Voz</h3>
+<p>Integración con Siri mediante solicitudes HTTP locales al ESP32 dentro de la red WiFi.</p>
+</div>
+
+<div class="card">
+<h3>Control Remoto</h3>
+<p>Uso de bot de Telegram para control desde cualquier ubicación mediante Internet.</p>
+</div>
+
+<div class="card">
+<h3>Arquitectura IoT</h3>
+<p>ESP32 funcionando como servidor web y cliente de mensajería IoT en tiempo real.</p>
+</div>
+
+<div class="card">
+<h3>Alta Compatibilidad</h3>
+<p>Compatible con iOS, redes WiFi domésticas y plataformas de mensajería modernas.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Funcionamiento</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Modo Local</h3>
+<p>Siri envía solicitudes HTTP directas al ESP32 para control instantáneo en la red doméstica.</p>
+</div>
+
+<div class="card">
+<h3>Modo Remoto</h3>
+<p>El usuario envía comandos /on y /off al bot de Telegram, que el ESP32 interpreta.</p>
+</div>
+
+<div class="card">
+<h3>Sincronización</h3>
+<p>Todos los métodos controlan el mismo GPIO del ESP32 garantizando coherencia del sistema.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Tecnologías</h2>
+<div class="flow">
+<span>ESP32</span>
+<span>Arduino</span>
+<span>WiFi</span>
+<span>Telegram Bot API</span>
+<span>HTTP Server</span>
+<span>iOS Shortcuts</span>
+</div>
+</section>
+
+<footer>
+Smart Light ESP32 — Proyecto IoT
+</footer>
+
+</body>
+</html>
